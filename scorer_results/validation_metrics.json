@@ -1,0 +1,147 @@
+{
+  "expanding_temporal_cv": [
+    {
+      "fold": "Jul 2025",
+      "train_n": 28406,
+      "test_n": 4847,
+      "baseline_tree": {
+        "mae": 51.25951476887638,
+        "rmse": 72.1016175313915,
+        "mape": 2.1036579155514277,
+        "r2": 0.9971856835699326,
+        "bias": -44.451349943623164
+      },
+      "hybrid": {
+        "mae": 32.87039129869495,
+        "rmse": 47.91175960982586,
+        "mape": 1.3703462375823745,
+        "r2": 0.9987572975554904,
+        "bias": 12.184302597049427
+      }
+    },
+    {
+      "fold": "Aug 2025",
+      "train_n": 33253,
+      "test_n": 4691,
+      "baseline_tree": {
+        "mae": 69.64613489572311,
+        "rmse": 91.26378735784596,
+        "mape": 2.9714609151648403,
+        "r2": 0.9952659305829327,
+        "bias": -68.15435383916117
+      },
+      "hybrid": {
+        "mae": 29.47469458696164,
+        "rmse": 42.41414397997384,
+        "mape": 1.2858066243180821,
+        "r2": 0.9989775100236336,
+        "bias": -1.2467831659289714
+      }
+    },
+    {
+      "fold": "Sep 2025",
+      "train_n": 37944,
+      "test_n": 4606,
+      "baseline_tree": {
+        "mae": 90.24175966141776,
+        "rmse": 115.1306283357485,
+        "mape": 3.7472047429284068,
+        "r2": 0.9930708523069774,
+        "bias": -89.12416254690271
+      },
+      "hybrid": {
+        "mae": 32.66545462330502,
+        "rmse": 47.130022276113934,
+        "mape": 1.3829994743460612,
+        "r2": 0.9988388365458196,
+        "bias": 6.719143648378925
+      }
+    },
+    {
+      "fold": "Oct 2025",
+      "train_n": 42550,
+      "test_n": 4773,
+      "baseline_tree": {
+        "mae": 103.28346443101805,
+        "rmse": 128.92291702732345,
+        "mape": 4.347807476851273,
+        "r2": 0.9911115140791984,
+        "bias": -102.94902774830697
+      },
+      "hybrid": {
+        "mae": 30.56694764353963,
+        "rmse": 44.10955517936648,
+        "mape": 1.3387433692154973,
+        "r2": 0.9989595220081046,
+        "bias": -6.601869505103231
+      }
+    }
+  ],
+  "two_month_holdout": {
+    "train_n": 37944,
+    "test_n": 9379,
+    "baseline_tree": {
+      "mae": 96.43513396350161,
+      "rmse": 122.13821932261666,
+      "mape": 4.0369900016702855,
+      "r2": 0.9921124017612412,
+      "bias": -95.62928853923506
+    },
+    "hybrid": {
+      "mae": 31.524065541344914,
+      "rmse": 45.61133301122872,
+      "mape": 1.3536983668533553,
+      "r2": 0.9989000140372821,
+      "bias": 2.394886436812689
+    }
+  },
+  "spatio_temporal_holdout": {
+    "held_out_cities": [
+      "Albany",
+      "Bakersfield",
+      "Chattanooga",
+      "Dallas",
+      "Lubbock",
+      "New York",
+      "Salt Lake City",
+      "Syracuse"
+    ],
+    "seen_n": 7235,
+    "seen_metrics": {
+      "mae": 30.675080787172327,
+      "rmse": 44.91987255601524,
+      "mape": 1.3608800794911757,
+      "r2": 0.998868039844514,
+      "bias": 3.594018074568182
+    },
+    "unseen_n": 2144,
+    "unseen_metrics": {
+      "mae": 39.1633104915149,
+      "rmse": 55.299178788381695,
+      "mape": 1.4852846171907148,
+      "r2": 0.9985698646556677,
+      "bias": 5.631835606729864
+    }
+  },
+  "data_quality": {
+    "train_total_rows": 48000,
+    "train_inlier_rows": 47323,
+    "train_outlier_rows_removed": 677,
+    "train_negative_weights_repaired": 292,
+    "val_negative_weights_repaired": 145,
+    "train_missing_weights": 300,
+    "val_missing_weights": 165,
+    "train_missing_market_index": 374,
+    "val_missing_market_index": 249,
+    "unseen_cities_in_val": [
+      "Allentown",
+      "Charlotte",
+      "Chicago",
+      "Jackson",
+      "Knoxville",
+      "Laredo",
+      "Norfolk",
+      "San Diego"
+    ]
+  }
+}
